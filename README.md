@@ -66,3 +66,4 @@ Faffner loads the preset with that slot bypassed and flags it in the preset list
 Klevgrand Faffner is a product of Klevgrand, a Swedish audio software developer. All trademarks and product names belong to their respective owners. This page is an independent quick-start reference for Windows users.
 
 <!-- m:714a454b00 -->
+
